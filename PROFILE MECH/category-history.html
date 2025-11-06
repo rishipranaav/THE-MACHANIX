@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>History Articles — THE MECHANIX</title>
+    <meta name="description" content="Browse history-related articles and timelines." />
+    <link rel="stylesheet" href="assets/styles.css" />
+  </head>
+  <body>
+    <header class="site-header" role="banner">
+      <div class="nav">
+        <a class="logo" href="index.html">THE MECHANIX</a>
+        <form id="search-form" class="search-bar" role="search">
+          <input id="site-search" class="search-input" type="search" placeholder="Filter history articles…" aria-label="Search" />
+          <button class="toggle" type="submit">Search</button>
+        </form>
+        <nav class="nav-links">
+          <a href="category-manufacturing.html">Manufacturing</a>
+          <a href="about.html">About</a>
+          <a href="contact.html">Contact</a>
+          <button id="theme-toggle" class="toggle">Dark Mode</button>
+        </nav>
+      </div>
+    </header>
+    <main class="page">
+      <nav class="breadcrumb"><a href="index.html">Home</a> · <span>History</span></nav>
+      <div class="grid">
+        <section>
+          <div class="content-card">
+            <h2 class="section-title">History</h2>
+            <p class="muted">Articles related to historical timelines and development of fields.</p>
+            <div class="cards">
+              <a class="article-card filterable" href="article-space.html" data-title="Evolution of Space Exploration" data-tags="history space science">
+                <h3>Evolution of Space Exploration</h3>
+                <p>Historical milestones and missions.</p>
+                <div class="tags"><span class="tag">History</span></div>
+              </a>
+            </div>
+            <p id="search-empty" class="muted hidden" style="margin-top:10px">No articles match your search.</p>
+          </div>
+        </section>
+        <aside class="sidebar">
+          <div class="content-card">
+            <h3>Categories</h3>
+            <ul>
+              <li><a href="category-science.html">Science</a></li>
+              <li><a href="category-technology.html">Technology</a></li>
+            </ul>
+          </div>
+        </aside>
+      </div>
+    </main>
+    <footer class="site-footer"><div class="footer-inner">© <span id="year"></span> THE MECHANIX</div></footer>
+    <script src="assets/main.js"></script>
+    <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+  </body>
+  </html>

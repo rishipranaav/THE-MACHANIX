@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Technology Articles — THE MECHANIX</title>
+    <meta name="description" content="Browse technology articles including AI history and quantum computing." />
+    <link rel="stylesheet" href="assets/styles.css" />
+  </head>
+  <body>
+    <header class="site-header" role="banner">
+      <div class="nav">
+        <a class="logo" href="index.html">THE MECHANIX</a>
+        <form id="search-form" class="search-bar" role="search">
+          <input id="site-search" class="search-input" type="search" placeholder="Filter technology articles…" aria-label="Search" />
+          <button class="toggle" type="submit">Search</button>
+        </form>
+        <nav class="nav-links">
+          <a href="category-manufacturing.html">Manufacturing</a>
+          <a href="about.html">About</a>
+          <a href="contact.html">Contact</a>
+          <button id="theme-toggle" class="toggle">Dark Mode</button>
+        </nav>
+      </div>
+    </header>
+    <main class="page">
+      <nav class="breadcrumb"><a href="index.html">Home</a> · <span>Technology</span></nav>
+      <div class="grid">
+        <section>
+          <div class="content-card">
+            <h2 class="section-title">Technology</h2>
+            <div class="cards">
+              <a class="article-card filterable" href="article-ai.html" data-title="History of Artificial Intelligence" data-tags="technology ai">
+                <h3>History of Artificial Intelligence</h3>
+                <p>From symbolic AI to deep learning.</p>
+                <div class="tags"><span class="tag">Technology</span></div>
+              </a>
+              <a class="article-card filterable" href="article-quantum.html" data-title="Basics of Quantum Computing" data-tags="technology quantum computing">
+                <h3>Basics of Quantum Computing</h3>
+                <p>Qubits and superposition explained.</p>
+                <div class="tags"><span class="tag">Technology</span></div>
+              </a>
+            </div>
+            <p id="search-empty" class="muted hidden" style="margin-top:10px">No articles match your search.</p>
+          </div>
+        </section>
+        <aside class="sidebar">
+          <div class="content-card">
+            <h3>Categories</h3>
+            <ul>
+              <li><a href="category-science.html">Science</a></li>
+              <li><a href="category-history.html">History</a></li>
+            </ul>
+          </div>
+        </aside>
+      </div>
+    </main>
+    <footer class="site-footer"><div class="footer-inner">© <span id="year"></span> THE MECHANIX</div></footer>
+    <script src="assets/main.js"></script>
+    <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+  </body>
+  </html>

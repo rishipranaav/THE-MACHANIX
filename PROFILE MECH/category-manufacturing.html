@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Manufacturing Technology — THE MECHANIX</title>
+    <meta name="description" content="Manufacturing Technology units: casting/forming, machine tools, welding & additive, metrology, CMM & optical." />
+    <link rel="stylesheet" href="assets/styles.css" />
+  </head>
+  <body>
+    <header class="site-header" role="banner">
+      <div class="nav">
+        <a class="logo" href="index.html">THE MECHANIX</a>
+        <form id="search-form" class="search-bar" role="search">
+          <input id="site-search" class="search-input" type="search" placeholder="Filter manufacturing units…" aria-label="Search" />
+          <button class="toggle" type="submit">Search</button>
+        </form>
+        <nav class="nav-links">
+          <a href="category-manufacturing.html">Manufacturing</a>
+          <a href="about.html">About</a>
+          <a href="contact.html">Contact</a>
+          <button id="theme-toggle" class="toggle">Dark Mode</button>
+        </nav>
+      </div>
+    </header>
+    <main class="page">
+      <nav class="breadcrumb"><a href="index.html">Home</a> · <span>Manufacturing Technology</span></nav>
+      <div class="grid">
+        <section>
+          <div class="content-card">
+            <h2 class="section-title">Units Overview</h2>
+            <div class="cards">
+              <a class="article-card filterable" href="article-casting-forming.html" data-title="Metal Casting and Forming Technology" data-tags="manufacturing casting forming">
+                <svg class="unit-image" viewBox="0 0 640 360" role="img" aria-label="Metal Casting and Forming overview image"><rect width="640" height="360" fill="#dddddd"></rect><text x="50%" y="50%" dominant-baseline="middle" text-anchor="middle" fill="#555555" font-size="24" font-family="system-ui">Metal Casting &amp; Forming</text></svg>
+                <h3>Unit 1: Metal Casting & Forming</h3>
+                <p>Patterns, allowances, moulding, gates/risers, processes and numericals.</p>
+                <div class="tags"><span class="tag">Manufacturing</span></div>
+              </a>
+              <a class="article-card filterable" href="article-machine-tools.html" data-title="Metal Cutting and Machine Tools" data-tags="manufacturing cutting tools cnc">
+                <svg class="unit-image" viewBox="0 0 640 360" role="img" aria-label="Cutting and machine tools overview image"><rect width="640" height="360" fill="#dddddd"></rect><text x="50%" y="50%" dominant-baseline="middle" text-anchor="middle" fill="#555555" font-size="24" font-family="system-ui">Cutting &amp; Machine Tools</text></svg>
+                <h3>Unit 2: Cutting & Machine Tools</h3>
+                <p>Orthogonal/oblique cutting, tool signature, fluids, CNC and grinding.</p>
+                <div class="tags"><span class="tag">Manufacturing</span></div>
+              </a>
+              <a class="article-card filterable" href="article-welding-additive.html" data-title="Welding and Additive Manufacturing" data-tags="manufacturing welding additive fdm sls loms lfn">
+                <svg class="unit-image" viewBox="0 0 640 360" role="img" aria-label="Welding and additive manufacturing overview image"><rect width="640" height="360" fill="#dddddd"></rect><text x="50%" y="50%" dominant-baseline="middle" text-anchor="middle" fill="#555555" font-size="24" font-family="system-ui">Welding &amp; Additive</text></svg>
+                <h3>Unit 3: Welding & Additive</h3>
+                <p>Processes, solidification, defects, inspection; FDM, SLS, LOM, LENS.</p>
+                <div class="tags"><span class="tag">Manufacturing</span></div>
+              </a>
+              <a class="article-card filterable" href="article-metrology.html" data-title="Introduction to Metrology and Measurement of Various Elements" data-tags="manufacturing metrology precision accuracy gauges surface roughness">
+                <svg class="unit-image" viewBox="0 0 640 360" role="img" aria-label="Metrology and measurement overview image"><rect width="640" height="360" fill="#dddddd"></rect><text x="50%" y="50%" dominant-baseline="middle" text-anchor="middle" fill="#555555" font-size="24" font-family="system-ui">Metrology &amp; Measurement</text></svg>
+                <h3>Unit 4: Metrology & Measurement</h3>
+                <p>Precision/accuracy, instruments, comparators, threads/gears, surface finish.</p>
+                <div class="tags"><span class="tag">Manufacturing</span></div>
+              </a>
+              <a class="article-card filterable" href="article-cmm-optical.html" data-title="Coordinate Measuring Machine and Optical" data-tags="manufacturing cmm laser scanning optical interferometer autocollimator">
+                <svg class="unit-image" viewBox="0 0 640 360" role="img" aria-label="Coordinate measuring machine and optical methods overview image"><rect width="640" height="360" fill="#dddddd"></rect><text x="50%" y="50%" dominant-baseline="middle" text-anchor="middle" fill="#555555" font-size="24" font-family="system-ui">CMM &amp; Optical</text></svg>
+                <h3>Unit 5: CMM & Optical</h3>
+                <p>CMM components, drives, probes; laser scanning; optical methods.</p>
+                <div class="tags"><span class="tag">Manufacturing</span></div>
+              </a>
+            </div>
+            <p id="search-empty" class="muted hidden" style="margin-top:10px">No units match your search.</p>
+          </div>
+        </section>
+        <aside class="sidebar">
+          <div class="content-card">
+            <h3>Related Categories</h3>
+            <ul>
+              <li><a href="category-technology.html">Technology</a></li>
+              <li><a href="category-science.html">Science</a></li>
+            </ul>
+          </div>
+        </aside>
+      </div>
+    </main>
+    <footer class="site-footer"><div class="footer-inner">© <span id="year"></span> THE MECHANIX</div></footer>
+    <script src="assets/main.js"></script>
+    <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+  </body>
+  </html>

@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>About — THE MECHANIX</title>
+    <meta name="description" content="About THE MECHANIX: mission and contribution policy." />
+    <link rel="stylesheet" href="assets/styles.css" />
+  </head>
+  <body>
+    <header class="site-header" role="banner">
+      <div class="nav">
+        <a class="logo" href="index.html">THE MECHANIX</a>
+        <form id="search-form" class="search-bar" role="search">
+          <input id="site-search" class="search-input" type="search" placeholder="Search…" aria-label="Search" />
+          <button class="toggle" type="submit">Search</button>
+        </form>
+        <nav class="nav-links">
+          <a href="category-manufacturing.html">Manufacturing</a>
+          <a href="about.html">About</a>
+          <a href="contact.html">Contact</a>
+          <button id="theme-toggle" class="toggle">Dark Mode</button>
+        </nav>
+      </div>
+    </header>
+    <main class="page">
+      <div class="grid">
+        <section>
+          <div class="content-card">
+            <h1>About THE MECHANIX</h1>
+            <p>THE MECHANIX is a modern, clean, and knowledge-driven content platform. Inspired by Wikipedia, it focuses on clarity, speed, and accessibility, offering well-structured articles across manufacturing and related disciplines.</p>
+            <h2>Mission</h2>
+            <p>Our mission is to make reliable information easy to find, read, and share. We prioritize simplicity in design, strong semantics, and fast performance.</p>
+            <h2>Contribution Policy</h2>
+            <p>Contributors are welcome to suggest edits, provide citations, and propose new topics. All submissions should be factual, neutral in tone, and appropriately referenced.</p>
+          </div>
+        </section>
+        <aside class="sidebar">
+          <div class="content-card">
+            <h3>Quick Links</h3>
+            <ul>
+              <li><a href="category-science.html">Science</a></li>
+              <li><a href="category-technology.html">Technology</a></li>
+              <li><a href="category-history.html">History</a></li>
+            </ul>
+          </div>
+        </aside>
+      </div>
+    </main>
+    <footer class="site-footer"><div class="footer-inner">© <span id="year"></span> THE MECHANIX • <a href="#">Terms</a></div></footer>
+    <script src="assets/main.js"></script>
+    <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+  </body>
+  </html>
